@@ -1,0 +1,1279 @@
+[Tue May 26 19:00:02 2026] PHP 8.5.6 Development Server (http://127.0.0.1:8000) started
+[Tue May 26 19:00:04 2026] 127.0.0.1:52605 Accepted
+[Tue May 26 19:00:04 2026] 127.0.0.1:52605 [302]: GET /
+[Tue May 26 19:00:04 2026] 127.0.0.1:52605 Closing
+[Tue May 26 19:00:24 2026] 127.0.0.1:52631 Accepted
+[Tue May 26 19:00:24 2026] 127.0.0.1:52631 [302]: GET /
+[Tue May 26 19:00:24 2026] 127.0.0.1:52631 Closing
+[Tue May 26 19:00:57 2026] 127.0.0.1:52645 Accepted
+[Tue May 26 19:00:57 2026] 127.0.0.1:52645 [200]: GET /login.php
+[Tue May 26 19:00:57 2026] 127.0.0.1:52645 Closing
+[Tue May 26 19:00:58 2026] 127.0.0.1:52646 Accepted
+[Tue May 26 19:00:58 2026] 127.0.0.1:52646 [200]: POST /login.php
+[Tue May 26 19:00:58 2026] 127.0.0.1:52646 Closing
+[Tue May 26 19:01:11 2026] 127.0.0.1:52649 Accepted
+[Tue May 26 19:01:11 2026] 127.0.0.1:52649 [200]: GET /login.php
+[Tue May 26 19:01:11 2026] 127.0.0.1:52649 Closing
+[Tue May 26 19:01:11 2026] 127.0.0.1:52650 Accepted
+[Tue May 26 19:01:11 2026] 127.0.0.1:52650 [200]: POST /login.php
+[Tue May 26 19:01:11 2026] 127.0.0.1:52650 Closing
+[Tue May 26 19:01:58 2026] 127.0.0.1:52655 Accepted
+[Tue May 26 19:01:58 2026] 127.0.0.1:52655 [200]: GET /login.php
+[Tue May 26 19:01:58 2026] 127.0.0.1:52655 Closing
+[Tue May 26 19:01:58 2026] 127.0.0.1:52656 Accepted
+[Tue May 26 19:01:58 2026] 127.0.0.1:52656 [302]: POST /login.php
+[Tue May 26 19:01:58 2026] 127.0.0.1:52656 Closing
+[Tue May 26 19:01:58 2026] 127.0.0.1:52657 Accepted
+[Tue May 26 19:01:58 2026] 127.0.0.1:52657 [200]: GET /dashboard.php
+[Tue May 26 19:01:58 2026] 127.0.0.1:52657 Closing
+[Tue May 26 19:07:45 2026] 127.0.0.1:52681 Accepted
+[Tue May 26 19:07:45 2026] 127.0.0.1:52681 [302]: GET /
+[Tue May 26 19:07:45 2026] 127.0.0.1:52681 Closing
+[Tue May 26 19:07:45 2026] 127.0.0.1:52682 Accepted
+[Tue May 26 19:07:45 2026] 127.0.0.1:52682 [200]: GET /login.php
+[Tue May 26 19:07:45 2026] 127.0.0.1:52682 Closing
+[Tue May 26 19:07:46 2026] 127.0.0.1:52683 Accepted
+[Tue May 26 19:07:46 2026] 127.0.0.1:52683 [200]: GET /assets/css/styles.css
+[Tue May 26 19:07:46 2026] 127.0.0.1:52683 Closing
+[Tue May 26 19:07:46 2026] 127.0.0.1:52701 Accepted
+[Tue May 26 19:07:46 2026] 127.0.0.1:52701 [302]: GET /
+[Tue May 26 19:07:46 2026] 127.0.0.1:52701 Closing
+[Tue May 26 19:07:46 2026] 127.0.0.1:52703 Accepted
+[Tue May 26 19:07:46 2026] 127.0.0.1:52703 [200]: GET /login.php
+[Tue May 26 19:07:46 2026] 127.0.0.1:52703 Closing
+[Tue May 26 19:07:46 2026] 127.0.0.1:52705 Accepted
+[Tue May 26 19:07:46 2026] 127.0.0.1:52705 [200]: GET /assets/css/styles.css
+[Tue May 26 19:07:46 2026] 127.0.0.1:52705 Closing
+[Tue May 26 19:07:51 2026] 127.0.0.1:52709 Accepted
+[Tue May 26 19:07:51 2026] 127.0.0.1:52709 [302]: POST /login.php
+[Tue May 26 19:07:51 2026] 127.0.0.1:52709 Closing
+[Tue May 26 19:07:51 2026] 127.0.0.1:52710 Accepted
+[Tue May 26 19:07:51 2026] 127.0.0.1:52710 [200]: GET /dashboard.php
+[Tue May 26 19:07:51 2026] 127.0.0.1:52710 Closing
+[Tue May 26 19:07:51 2026] 127.0.0.1:52711 Accepted
+[Tue May 26 19:07:51 2026] 127.0.0.1:52711 [200]: GET /assets/js/app.js
+[Tue May 26 19:07:51 2026] 127.0.0.1:52712 Accepted
+[Tue May 26 19:07:51 2026] 127.0.0.1:52711 Closing
+[Tue May 26 19:07:51 2026] 127.0.0.1:52712 [200]: GET /assets/css/styles.css
+[Tue May 26 19:07:51 2026] 127.0.0.1:52712 Closing
+[Tue May 26 19:15:34 2026] 127.0.0.1:52776 Accepted
+[Tue May 26 19:15:34 2026] 127.0.0.1:52776 [302]: GET /dashboard.php
+[Tue May 26 19:15:34 2026] 127.0.0.1:52776 Closing
+[Tue May 26 19:17:11 2026] 127.0.0.1:52789 Accepted
+[Tue May 26 19:17:11 2026] 127.0.0.1:52789 [200]: GET /login.php
+[Tue May 26 19:17:11 2026] 127.0.0.1:52789 Closing
+[Tue May 26 19:17:11 2026] 127.0.0.1:52791 Accepted
+[Tue May 26 19:17:11 2026] 127.0.0.1:52791 [200]: GET /assets/css/styles.css
+[Tue May 26 19:17:11 2026] 127.0.0.1:52791 Closing
+[Tue May 26 19:17:13 2026] 127.0.0.1:52805 Accepted
+[Tue May 26 19:17:13 2026] 127.0.0.1:52805 [302]: GET /favicon.ico
+[Tue May 26 19:17:13 2026] 127.0.0.1:52805 Closing
+[Tue May 26 19:17:13 2026] 127.0.0.1:52806 Accepted
+[Tue May 26 19:17:13 2026] 127.0.0.1:52806 [200]: GET /login.php
+[Tue May 26 19:17:13 2026] 127.0.0.1:52806 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52807 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52807 [302]: POST /login.php
+[Tue May 26 19:17:14 2026] 127.0.0.1:52807 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52808 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52808 [200]: GET /dashboard.php
+[Tue May 26 19:17:14 2026] 127.0.0.1:52808 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52809 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52809 [200]: GET /assets/css/styles.css
+[Tue May 26 19:17:14 2026] 127.0.0.1:52809 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52810 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52810 [200]: GET /assets/js/app.js
+[Tue May 26 19:17:14 2026] 127.0.0.1:52810 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52811 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52811 [302]: GET /favicon.ico
+[Tue May 26 19:17:14 2026] 127.0.0.1:52811 Closing
+[Tue May 26 19:17:14 2026] 127.0.0.1:52812 Accepted
+[Tue May 26 19:17:14 2026] 127.0.0.1:52812 [200]: GET /dashboard.php
+[Tue May 26 19:17:14 2026] 127.0.0.1:52812 Closing
+[Tue May 26 19:17:40 2026] 127.0.0.1:52814 Accepted
+[Tue May 26 19:17:40 2026] 127.0.0.1:52814 [200]: GET /login.php
+[Tue May 26 19:17:40 2026] 127.0.0.1:52814 Closing
+[Tue May 26 19:17:40 2026] 127.0.0.1:52815 Accepted
+[Tue May 26 19:17:40 2026] 127.0.0.1:52815 [200]: GET /assets/css/styles.css
+[Tue May 26 19:17:40 2026] 127.0.0.1:52815 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52829 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52829 [302]: GET /favicon.ico
+[Tue May 26 19:17:43 2026] 127.0.0.1:52829 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52830 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52830 [200]: GET /login.php
+[Tue May 26 19:17:43 2026] 127.0.0.1:52830 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52831 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52831 [302]: POST /login.php
+[Tue May 26 19:17:43 2026] 127.0.0.1:52831 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52832 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52832 [200]: GET /dashboard.php
+[Tue May 26 19:17:43 2026] 127.0.0.1:52832 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52833 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52834 Accepted
+[Tue May 26 19:17:43 2026] 127.0.0.1:52833 [200]: GET /assets/css/styles.css
+[Tue May 26 19:17:43 2026] 127.0.0.1:52834 [200]: GET /assets/js/app.js
+[Tue May 26 19:17:43 2026] 127.0.0.1:52833 Closing
+[Tue May 26 19:17:43 2026] 127.0.0.1:52834 Closing
+[Tue May 26 19:17:44 2026] 127.0.0.1:52835 Accepted
+[Tue May 26 19:17:44 2026] 127.0.0.1:52835 [302]: GET /favicon.ico
+[Tue May 26 19:17:44 2026] 127.0.0.1:52835 Closing
+[Tue May 26 19:17:44 2026] 127.0.0.1:52836 Accepted
+[Tue May 26 19:17:44 2026] 127.0.0.1:52836 [200]: GET /dashboard.php
+[Tue May 26 19:17:44 2026] 127.0.0.1:52836 Closing
+[Tue May 26 19:18:11 2026] 127.0.0.1:52838 Accepted
+[Tue May 26 19:18:11 2026] 127.0.0.1:52838 [200]: GET /login.php
+[Tue May 26 19:18:11 2026] 127.0.0.1:52838 Closing
+[Tue May 26 19:18:11 2026] 127.0.0.1:52839 Accepted
+[Tue May 26 19:18:11 2026] 127.0.0.1:52839 [200]: GET /assets/css/styles.css
+[Tue May 26 19:18:11 2026] 127.0.0.1:52839 Closing
+[Tue May 26 19:18:16 2026] 127.0.0.1:52858 Accepted
+[Tue May 26 19:18:16 2026] 127.0.0.1:52858 [302]: GET /favicon.ico
+[Tue May 26 19:18:16 2026] 127.0.0.1:52858 Closing
+[Tue May 26 19:18:16 2026] 127.0.0.1:52859 Accepted
+[Tue May 26 19:18:16 2026] 127.0.0.1:52859 [200]: GET /login.php
+[Tue May 26 19:18:16 2026] 127.0.0.1:52859 Closing
+[Tue May 26 19:18:16 2026] 127.0.0.1:52860 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52860 [302]: POST /login.php
+[Tue May 26 19:18:17 2026] 127.0.0.1:52860 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52861 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52861 [200]: GET /dashboard.php
+[Tue May 26 19:18:17 2026] 127.0.0.1:52861 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52862 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52863 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52862 [200]: GET /assets/css/styles.css
+[Tue May 26 19:18:17 2026] 127.0.0.1:52863 [200]: GET /assets/js/app.js
+[Tue May 26 19:18:17 2026] 127.0.0.1:52862 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52863 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52864 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52864 [302]: GET /favicon.ico
+[Tue May 26 19:18:17 2026] 127.0.0.1:52864 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52865 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52866 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52865 [200]: GET /assignments.php
+[Tue May 26 19:18:17 2026] 127.0.0.1:52865 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52866 [200]: GET /dashboard.php
+[Tue May 26 19:18:17 2026] 127.0.0.1:52866 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52867 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52867 [200]: GET /assets/css/styles.css
+[Tue May 26 19:18:17 2026] 127.0.0.1:52867 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52868 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52868 [200]: GET /assets/js/app.js
+[Tue May 26 19:18:17 2026] 127.0.0.1:52868 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52869 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52869 [302]: GET /favicon.ico
+[Tue May 26 19:18:17 2026] 127.0.0.1:52869 Closing
+[Tue May 26 19:18:17 2026] 127.0.0.1:52870 Accepted
+[Tue May 26 19:18:17 2026] 127.0.0.1:52870 [200]: GET /dashboard.php
+[Tue May 26 19:18:17 2026] 127.0.0.1:52870 Closing
+[Tue May 26 19:19:14 2026] 127.0.0.1:52875 Accepted
+[Tue May 26 19:19:14 2026] 127.0.0.1:52875 [200]: GET /login.php
+[Tue May 26 19:19:14 2026] 127.0.0.1:52875 Closing
+[Tue May 26 19:19:14 2026] 127.0.0.1:52876 Accepted
+[Tue May 26 19:19:14 2026] 127.0.0.1:52876 [302]: POST /login.php
+[Tue May 26 19:19:14 2026] 127.0.0.1:52876 Closing
+[Tue May 26 19:19:14 2026] 127.0.0.1:52877 Accepted
+[Tue May 26 19:19:14 2026] 127.0.0.1:52877 [200]: GET /dashboard.php
+[Tue May 26 19:19:14 2026] 127.0.0.1:52877 Closing
+[Tue May 26 19:27:53 2026] 127.0.0.1:52940 Accepted
+[Tue May 26 19:27:53 2026] 127.0.0.1:52940 [200]: GET /timetable.php
+[Tue May 26 19:27:53 2026] 127.0.0.1:52940 Closing
+[Tue May 26 19:27:53 2026] 127.0.0.1:52941 Accepted
+[Tue May 26 19:27:53 2026] 127.0.0.1:52941 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:27:53 2026] 127.0.0.1:52941 Closing
+[Tue May 26 19:27:54 2026] 127.0.0.1:52942 Accepted
+[Tue May 26 19:27:54 2026] 127.0.0.1:52942 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:27:54 2026] 127.0.0.1:52942 Closing
+[Tue May 26 19:28:05 2026] 127.0.0.1:52964 Accepted
+[Tue May 26 19:28:05 2026] 127.0.0.1:52964 [200]: GET /dashboard.php
+[Tue May 26 19:28:05 2026] 127.0.0.1:52964 Closing
+[Tue May 26 19:28:05 2026] 127.0.0.1:52965 Accepted
+[Tue May 26 19:28:05 2026] 127.0.0.1:52965 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:28:05 2026] 127.0.0.1:52965 Closing
+[Tue May 26 19:28:05 2026] 127.0.0.1:52966 Accepted
+[Tue May 26 19:28:05 2026] 127.0.0.1:52966 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:28:05 2026] 127.0.0.1:52966 Closing
+[Tue May 26 19:34:15 2026] 127.0.0.1:53011 Accepted
+[Tue May 26 19:34:15 2026] 127.0.0.1:53011 [200]: GET /dashboard.php
+[Tue May 26 19:34:15 2026] 127.0.0.1:53011 Closing
+[Tue May 26 19:34:15 2026] 127.0.0.1:53012 Accepted
+[Tue May 26 19:34:15 2026] 127.0.0.1:53013 Accepted
+[Tue May 26 19:34:15 2026] 127.0.0.1:53012 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:34:15 2026] 127.0.0.1:53013 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:34:15 2026] 127.0.0.1:53012 Closing
+[Tue May 26 19:34:15 2026] 127.0.0.1:53013 Closing
+[Tue May 26 19:50:21 2026] 127.0.0.1:53134 Accepted
+[Tue May 26 19:50:21 2026] 127.0.0.1:53134 [200]: GET /dashboard.php
+[Tue May 26 19:50:21 2026] 127.0.0.1:53134 Closing
+[Tue May 26 19:50:21 2026] 127.0.0.1:53135 Accepted
+[Tue May 26 19:50:21 2026] 127.0.0.1:53136 Accepted
+[Tue May 26 19:50:21 2026] 127.0.0.1:53135 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:50:21 2026] 127.0.0.1:53136 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:50:21 2026] 127.0.0.1:53135 Closing
+[Tue May 26 19:50:21 2026] 127.0.0.1:53136 Closing
+[Tue May 26 19:53:58 2026] 127.0.0.1:53171 Accepted
+[Tue May 26 19:53:58 2026] 127.0.0.1:53171 [200]: GET /login.php
+[Tue May 26 19:53:58 2026] 127.0.0.1:53171 Closing
+[Tue May 26 19:53:58 2026] 127.0.0.1:53172 Accepted
+[Tue May 26 19:53:58 2026] 127.0.0.1:53172 [302]: POST /login.php
+[Tue May 26 19:53:58 2026] 127.0.0.1:53172 Closing
+[Tue May 26 19:53:58 2026] 127.0.0.1:53173 Accepted
+[Tue May 26 19:53:58 2026] 127.0.0.1:53173 [200]: GET /dashboard.php
+[Tue May 26 19:53:58 2026] 127.0.0.1:53173 Closing
+[Tue May 26 19:55:20 2026] 127.0.0.1:53186 Accepted
+[Tue May 26 19:55:20 2026] 127.0.0.1:53186 [200]: GET /login.php
+[Tue May 26 19:55:20 2026] 127.0.0.1:53186 Closing
+[Tue May 26 19:55:20 2026] 127.0.0.1:53187 Accepted
+[Tue May 26 19:55:20 2026] 127.0.0.1:53187 [200]: GET /assets/css/styles.css
+[Tue May 26 19:55:20 2026] 127.0.0.1:53187 Closing
+[Tue May 26 19:55:23 2026] 127.0.0.1:53205 Accepted
+[Tue May 26 19:55:23 2026] 127.0.0.1:53205 [302]: GET /favicon.ico
+[Tue May 26 19:55:23 2026] 127.0.0.1:53205 Closing
+[Tue May 26 19:55:23 2026] 127.0.0.1:53206 Accepted
+[Tue May 26 19:55:23 2026] 127.0.0.1:53206 [200]: GET /login.php
+[Tue May 26 19:55:23 2026] 127.0.0.1:53206 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53207 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53207 [302]: POST /login.php
+[Tue May 26 19:55:24 2026] 127.0.0.1:53207 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53208 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53208 [200]: GET /dashboard.php
+[Tue May 26 19:55:24 2026] 127.0.0.1:53208 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53209 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53209 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:55:24 2026] 127.0.0.1:53209 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53210 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53210 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:55:24 2026] 127.0.0.1:53210 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53211 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53211 [302]: GET /favicon.ico
+[Tue May 26 19:55:24 2026] 127.0.0.1:53211 Closing
+[Tue May 26 19:55:24 2026] 127.0.0.1:53212 Accepted
+[Tue May 26 19:55:24 2026] 127.0.0.1:53212 [200]: GET /dashboard.php
+[Tue May 26 19:55:24 2026] 127.0.0.1:53212 Closing
+[Tue May 26 19:58:51 2026] 127.0.0.1:53243 Accepted
+[Tue May 26 19:58:51 2026] 127.0.0.1:53243 [200]: GET /login.php
+[Tue May 26 19:58:51 2026] 127.0.0.1:53243 Closing
+[Tue May 26 19:58:51 2026] 127.0.0.1:53244 Accepted
+[Tue May 26 19:58:51 2026] 127.0.0.1:53244 [200]: GET /assets/css/styles.css
+[Tue May 26 19:58:51 2026] 127.0.0.1:53244 Closing
+[Tue May 26 19:58:56 2026] 127.0.0.1:53264 Accepted
+[Tue May 26 19:58:56 2026] 127.0.0.1:53264 [302]: GET /favicon.ico
+[Tue May 26 19:58:56 2026] 127.0.0.1:53264 Closing
+[Tue May 26 19:58:56 2026] 127.0.0.1:53265 Accepted
+[Tue May 26 19:58:56 2026] 127.0.0.1:53265 [200]: GET /login.php
+[Tue May 26 19:58:56 2026] 127.0.0.1:53265 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53280 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53280 [302]: POST /login.php
+[Tue May 26 19:58:59 2026] 127.0.0.1:53280 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53281 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53281 [200]: GET /dashboard.php
+[Tue May 26 19:58:59 2026] 127.0.0.1:53281 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53282 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53282 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 19:58:59 2026] 127.0.0.1:53282 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53283 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53283 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 19:58:59 2026] 127.0.0.1:53283 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53285 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53285 [302]: GET /favicon.ico
+[Tue May 26 19:58:59 2026] 127.0.0.1:53285 Closing
+[Tue May 26 19:58:59 2026] 127.0.0.1:53286 Accepted
+[Tue May 26 19:58:59 2026] 127.0.0.1:53286 [200]: GET /dashboard.php
+[Tue May 26 19:58:59 2026] 127.0.0.1:53286 Closing
+[Tue May 26 20:01:01 2026] 127.0.0.1:53292 Accepted
+[Tue May 26 20:01:01 2026] 127.0.0.1:53292 [200]: GET /login.php
+[Tue May 26 20:01:01 2026] 127.0.0.1:53292 Closing
+[Tue May 26 20:01:01 2026] 127.0.0.1:53293 Accepted
+[Tue May 26 20:01:01 2026] 127.0.0.1:53293 [200]: GET /assets/css/styles.css
+[Tue May 26 20:01:01 2026] 127.0.0.1:53293 Closing
+[Tue May 26 20:01:05 2026] 127.0.0.1:53313 Accepted
+[Tue May 26 20:01:05 2026] 127.0.0.1:53313 [302]: GET /favicon.ico
+[Tue May 26 20:01:05 2026] 127.0.0.1:53313 Closing
+[Tue May 26 20:01:05 2026] 127.0.0.1:53314 Accepted
+[Tue May 26 20:01:05 2026] 127.0.0.1:53314 [200]: GET /login.php
+[Tue May 26 20:01:05 2026] 127.0.0.1:53314 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53315 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53315 [302]: POST /login.php
+[Tue May 26 20:01:06 2026] 127.0.0.1:53315 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53319 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53319 [200]: GET /dashboard.php
+[Tue May 26 20:01:06 2026] 127.0.0.1:53319 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53320 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53320 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 20:01:06 2026] 127.0.0.1:53320 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53321 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53321 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 20:01:06 2026] 127.0.0.1:53321 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53323 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53323 [302]: GET /favicon.ico
+[Tue May 26 20:01:06 2026] 127.0.0.1:53323 Closing
+[Tue May 26 20:01:06 2026] 127.0.0.1:53324 Accepted
+[Tue May 26 20:01:06 2026] 127.0.0.1:53324 [200]: GET /dashboard.php
+[Tue May 26 20:01:06 2026] 127.0.0.1:53324 Closing
+[Tue May 26 20:03:42 2026] 127.0.0.1:53339 Accepted
+[Tue May 26 20:03:42 2026] 127.0.0.1:53339 [200]: GET /login.php
+[Tue May 26 20:03:42 2026] 127.0.0.1:53339 Closing
+[Tue May 26 20:03:42 2026] 127.0.0.1:53340 Accepted
+[Tue May 26 20:03:42 2026] 127.0.0.1:53340 [302]: POST /login.php
+[Tue May 26 20:03:42 2026] 127.0.0.1:53340 Closing
+[Tue May 26 20:03:42 2026] 127.0.0.1:53341 Accepted
+[Tue May 26 20:03:42 2026] 127.0.0.1:53341 [200]: GET /dashboard.php
+[Tue May 26 20:03:42 2026] 127.0.0.1:53341 Closing
+[Tue May 26 20:04:44 2026] 127.0.0.1:53348 Accepted
+[Tue May 26 20:04:44 2026] 127.0.0.1:53348 [200]: GET /login.php
+[Tue May 26 20:04:44 2026] 127.0.0.1:53348 Closing
+[Tue May 26 20:04:44 2026] 127.0.0.1:53349 Accepted
+[Tue May 26 20:04:44 2026] 127.0.0.1:53349 [200]: GET /assets/css/styles.css
+[Tue May 26 20:04:44 2026] 127.0.0.1:53349 Closing
+[Tue May 26 20:04:45 2026] 127.0.0.1:53365 Accepted
+[Tue May 26 20:04:45 2026] 127.0.0.1:53365 [302]: GET /favicon.ico
+[Tue May 26 20:04:45 2026] 127.0.0.1:53365 Closing
+[Tue May 26 20:04:45 2026] 127.0.0.1:53366 Accepted
+[Tue May 26 20:04:45 2026] 127.0.0.1:53366 [200]: GET /login.php
+[Tue May 26 20:04:45 2026] 127.0.0.1:53366 Closing
+[Tue May 26 20:04:46 2026] 127.0.0.1:53368 Accepted
+[Tue May 26 20:04:46 2026] 127.0.0.1:53368 [302]: POST /login.php
+[Tue May 26 20:04:46 2026] 127.0.0.1:53368 Closing
+[Tue May 26 20:04:47 2026] 127.0.0.1:53369 Accepted
+[Tue May 26 20:04:47 2026] 127.0.0.1:53369 [200]: GET /dashboard.php
+[Tue May 26 20:04:47 2026] 127.0.0.1:53369 Closing
+[Tue May 26 20:04:47 2026] 127.0.0.1:53370 Accepted
+[Tue May 26 20:04:47 2026] 127.0.0.1:53371 Accepted
+[Tue May 26 20:04:47 2026] 127.0.0.1:53370 [200]: GET /assets/css/styles.css?v=20260526-redesign
+[Tue May 26 20:04:47 2026] 127.0.0.1:53371 [200]: GET /assets/js/app.js?v=20260526-redesign
+[Tue May 26 20:04:47 2026] 127.0.0.1:53370 Closing
+[Tue May 26 20:04:47 2026] 127.0.0.1:53371 Closing
+[Tue May 26 20:04:47 2026] 127.0.0.1:53372 Accepted
+[Tue May 26 20:04:47 2026] 127.0.0.1:53372 [302]: GET /favicon.ico
+[Tue May 26 20:04:47 2026] 127.0.0.1:53372 Closing
+[Tue May 26 20:04:47 2026] 127.0.0.1:53373 Accepted
+[Tue May 26 20:04:47 2026] 127.0.0.1:53373 [200]: GET /dashboard.php
+[Tue May 26 20:04:47 2026] 127.0.0.1:53373 Closing
+[Tue May 26 20:23:01 2026] 127.0.0.1:53554 Accepted
+[Tue May 26 20:23:01 2026] 127.0.0.1:53554 [200]: GET /login.php
+[Tue May 26 20:23:01 2026] 127.0.0.1:53554 Closing
+[Tue May 26 20:23:01 2026] 127.0.0.1:53555 Accepted
+[Tue May 26 20:23:02 2026] 127.0.0.1:53555 [302]: POST /login.php
+[Tue May 26 20:23:02 2026] 127.0.0.1:53555 Closing
+[Tue May 26 20:23:02 2026] 127.0.0.1:53556 Accepted
+[Tue May 26 20:23:02 2026] 127.0.0.1:53556 [200]: GET /dashboard.php
+[Tue May 26 20:23:02 2026] 127.0.0.1:53556 Closing
+[Tue May 26 20:23:43 2026] 127.0.0.1:53563 Accepted
+[Tue May 26 20:23:43 2026] 127.0.0.1:53563 [200]: GET /login.php
+[Tue May 26 20:23:43 2026] 127.0.0.1:53563 Closing
+[Tue May 26 20:23:43 2026] 127.0.0.1:53564 Accepted
+[Tue May 26 20:23:43 2026] 127.0.0.1:53564 [200]: GET /assets/css/styles.css
+[Tue May 26 20:23:43 2026] 127.0.0.1:53564 Closing
+[Tue May 26 20:23:45 2026] 127.0.0.1:53580 Accepted
+[Tue May 26 20:23:45 2026] 127.0.0.1:53580 [302]: GET /favicon.ico
+[Tue May 26 20:23:45 2026] 127.0.0.1:53580 Closing
+[Tue May 26 20:23:45 2026] 127.0.0.1:53581 Accepted
+[Tue May 26 20:23:45 2026] 127.0.0.1:53581 [200]: GET /login.php
+[Tue May 26 20:23:45 2026] 127.0.0.1:53581 Closing
+[Tue May 26 20:23:46 2026] 127.0.0.1:53585 Accepted
+[Tue May 26 20:23:46 2026] 127.0.0.1:53585 [302]: POST /login.php
+[Tue May 26 20:23:46 2026] 127.0.0.1:53585 Closing
+[Tue May 26 20:23:46 2026] 127.0.0.1:53586 Accepted
+[Tue May 26 20:23:46 2026] 127.0.0.1:53586 [200]: GET /dashboard.php
+[Tue May 26 20:23:46 2026] 127.0.0.1:53586 Closing
+[Tue May 26 20:23:46 2026] 127.0.0.1:53587 Accepted
+[Tue May 26 20:23:47 2026] 127.0.0.1:53588 Accepted
+[Tue May 26 20:23:47 2026] 127.0.0.1:53587 [200]: GET /assets/css/styles.css?v=20260526-appeal
+[Tue May 26 20:23:47 2026] 127.0.0.1:53588 [200]: GET /assets/js/app.js?v=20260526-appeal
+[Tue May 26 20:23:47 2026] 127.0.0.1:53587 Closing
+[Tue May 26 20:23:47 2026] 127.0.0.1:53588 Closing
+[Tue May 26 20:23:47 2026] 127.0.0.1:53590 Accepted
+[Tue May 26 20:23:47 2026] 127.0.0.1:53590 [302]: GET /favicon.ico
+[Tue May 26 20:23:47 2026] 127.0.0.1:53590 Closing
+[Tue May 26 20:23:47 2026] 127.0.0.1:53591 Accepted
+[Tue May 26 20:23:47 2026] 127.0.0.1:53591 [200]: GET /dashboard.php
+[Tue May 26 20:23:47 2026] 127.0.0.1:53591 Closing
+[Tue May 26 20:26:31 2026] 127.0.0.1:53602 Accepted
+[Tue May 26 20:26:31 2026] 127.0.0.1:53602 [200]: GET /login.php
+[Tue May 26 20:26:31 2026] 127.0.0.1:53602 Closing
+[Tue May 26 20:26:32 2026] 127.0.0.1:53603 Accepted
+[Tue May 26 20:26:32 2026] 127.0.0.1:53603 [200]: GET /assets/css/styles.css
+[Tue May 26 20:26:32 2026] 127.0.0.1:53603 Closing
+[Tue May 26 20:26:34 2026] 127.0.0.1:53618 Accepted
+[Tue May 26 20:26:34 2026] 127.0.0.1:53618 [302]: GET /favicon.ico
+[Tue May 26 20:26:34 2026] 127.0.0.1:53618 Closing
+[Tue May 26 20:26:34 2026] 127.0.0.1:53619 Accepted
+[Tue May 26 20:26:34 2026] 127.0.0.1:53619 [200]: GET /login.php
+[Tue May 26 20:26:34 2026] 127.0.0.1:53619 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53620 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53620 [302]: POST /login.php
+[Tue May 26 20:26:35 2026] 127.0.0.1:53620 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53621 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53621 [200]: GET /dashboard.php
+[Tue May 26 20:26:35 2026] 127.0.0.1:53621 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53622 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53622 [200]: GET /assets/css/styles.css?v=20260526-appeal
+[Tue May 26 20:26:35 2026] 127.0.0.1:53623 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53623 [200]: GET /assets/js/app.js?v=20260526-appeal
+[Tue May 26 20:26:35 2026] 127.0.0.1:53622 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53623 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53624 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53624 [302]: GET /favicon.ico
+[Tue May 26 20:26:35 2026] 127.0.0.1:53624 Closing
+[Tue May 26 20:26:35 2026] 127.0.0.1:53625 Accepted
+[Tue May 26 20:26:35 2026] 127.0.0.1:53625 [200]: GET /dashboard.php
+[Tue May 26 20:26:35 2026] 127.0.0.1:53625 Closing
+[Tue May 26 20:50:24 2026] 127.0.0.1:53776 Accepted
+[Tue May 26 20:50:24 2026] 127.0.0.1:53776 [200]: GET /login.php
+[Tue May 26 20:50:24 2026] 127.0.0.1:53776 Closing
+[Tue May 26 20:50:24 2026] 127.0.0.1:53777 Accepted
+[Tue May 26 20:50:24 2026] 127.0.0.1:53777 [200]: GET /assets/css/styles.css
+[Tue May 26 20:50:24 2026] 127.0.0.1:53777 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53804 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53804 [302]: GET /favicon.ico
+[Tue May 26 20:50:31 2026] 127.0.0.1:53804 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53805 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53805 [200]: GET /login.php
+[Tue May 26 20:50:31 2026] 127.0.0.1:53805 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53808 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53808 [302]: POST /login.php
+[Tue May 26 20:50:31 2026] 127.0.0.1:53808 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53809 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53809 [200]: GET /dashboard.php
+[Tue May 26 20:50:31 2026] 127.0.0.1:53809 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53810 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53810 [200]: GET /assets/css/styles.css?v=20260526-appeal
+[Tue May 26 20:50:31 2026] 127.0.0.1:53810 Closing
+[Tue May 26 20:50:31 2026] 127.0.0.1:53811 Accepted
+[Tue May 26 20:50:31 2026] 127.0.0.1:53811 [200]: GET /assets/js/app.js?v=20260526-appeal
+[Tue May 26 20:50:31 2026] 127.0.0.1:53811 Closing
+[Tue May 26 20:50:32 2026] 127.0.0.1:53812 Accepted
+[Tue May 26 20:50:32 2026] 127.0.0.1:53812 [302]: GET /favicon.ico
+[Tue May 26 20:50:32 2026] 127.0.0.1:53812 Closing
+[Tue May 26 20:50:32 2026] 127.0.0.1:53813 Accepted
+[Tue May 26 20:50:32 2026] 127.0.0.1:53813 [200]: GET /dashboard.php
+[Tue May 26 20:50:32 2026] 127.0.0.1:53813 Closing
+[Tue May 26 20:52:03 2026] 127.0.0.1:53823 Accepted
+[Tue May 26 20:52:03 2026] 127.0.0.1:53823 [200]: GET /login.php
+[Tue May 26 20:52:03 2026] 127.0.0.1:53823 Closing
+[Tue May 26 20:52:03 2026] 127.0.0.1:53824 Accepted
+[Tue May 26 20:52:03 2026] 127.0.0.1:53824 [200]: GET /assets/css/styles.css
+[Tue May 26 20:52:03 2026] 127.0.0.1:53824 Closing
+[Tue May 26 20:52:07 2026] 127.0.0.1:53847 Accepted
+[Tue May 26 20:52:07 2026] 127.0.0.1:53847 [302]: GET /favicon.ico
+[Tue May 26 20:52:07 2026] 127.0.0.1:53847 Closing
+[Tue May 26 20:52:07 2026] 127.0.0.1:53848 Accepted
+[Tue May 26 20:52:07 2026] 127.0.0.1:53848 [200]: GET /login.php
+[Tue May 26 20:52:07 2026] 127.0.0.1:53848 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53851 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53851 [302]: POST /login.php
+[Tue May 26 20:52:08 2026] 127.0.0.1:53851 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53854 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53854 [200]: GET /dashboard.php
+[Tue May 26 20:52:08 2026] 127.0.0.1:53854 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53855 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53856 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53855 [200]: GET /assets/css/styles.css?v=20260526-appeal
+[Tue May 26 20:52:08 2026] 127.0.0.1:53856 [200]: GET /assets/js/app.js?v=20260526-appeal
+[Tue May 26 20:52:08 2026] 127.0.0.1:53855 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53856 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53857 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53857 [302]: GET /favicon.ico
+[Tue May 26 20:52:08 2026] 127.0.0.1:53857 Closing
+[Tue May 26 20:52:08 2026] 127.0.0.1:53858 Accepted
+[Tue May 26 20:52:08 2026] 127.0.0.1:53858 [200]: GET /dashboard.php
+[Tue May 26 20:52:08 2026] 127.0.0.1:53858 Closing
+[Tue May 26 20:57:35 2026] 127.0.0.1:53893 Accepted
+[Tue May 26 20:57:35 2026] 127.0.0.1:53893 [200]: GET /login.php
+[Tue May 26 20:57:35 2026] 127.0.0.1:53893 Closing
+[Tue May 26 20:57:35 2026] 127.0.0.1:53895 Accepted
+[Tue May 26 20:57:35 2026] 127.0.0.1:53895 [200]: GET /assets/css/styles.css
+[Tue May 26 20:57:35 2026] 127.0.0.1:53895 Closing
+[Tue May 26 20:57:39 2026] 127.0.0.1:53910 Accepted
+[Tue May 26 20:57:39 2026] 127.0.0.1:53910 [302]: GET /favicon.ico
+[Tue May 26 20:57:39 2026] 127.0.0.1:53910 Closing
+[Tue May 26 20:57:39 2026] 127.0.0.1:53911 Accepted
+[Tue May 26 20:57:39 2026] 127.0.0.1:53911 [200]: GET /login.php
+[Tue May 26 20:57:39 2026] 127.0.0.1:53911 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53912 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53912 [302]: POST /login.php
+[Tue May 26 20:57:40 2026] 127.0.0.1:53912 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53913 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53913 [200]: GET /dashboard.php
+[Tue May 26 20:57:40 2026] 127.0.0.1:53913 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53914 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53914 [200]: GET /assets/css/styles.css?v=20260526-appeal
+[Tue May 26 20:57:40 2026] 127.0.0.1:53914 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53915 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53915 [200]: GET /assets/js/app.js?v=20260526-appeal
+[Tue May 26 20:57:40 2026] 127.0.0.1:53915 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53916 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53916 [302]: GET /favicon.ico
+[Tue May 26 20:57:40 2026] 127.0.0.1:53916 Closing
+[Tue May 26 20:57:40 2026] 127.0.0.1:53917 Accepted
+[Tue May 26 20:57:40 2026] 127.0.0.1:53917 [200]: GET /dashboard.php
+[Tue May 26 20:57:40 2026] 127.0.0.1:53917 Closing
+[Tue May 26 21:00:54 2026] 127.0.0.1:53984 Accepted
+[Tue May 26 21:00:54 2026] 127.0.0.1:53984 [200]: GET /login.php
+[Tue May 26 21:00:54 2026] 127.0.0.1:53984 Closing
+[Tue May 26 21:00:54 2026] 127.0.0.1:53985 Accepted
+[Tue May 26 21:00:55 2026] 127.0.0.1:53985 [302]: POST /login.php
+[Tue May 26 21:00:55 2026] 127.0.0.1:53985 Closing
+[Tue May 26 21:00:55 2026] 127.0.0.1:53986 Accepted
+[Tue May 26 21:00:55 2026] 127.0.0.1:53986 [200]: GET /dashboard.php
+[Tue May 26 21:00:55 2026] 127.0.0.1:53986 Closing
+[Tue May 26 21:03:48 2026] 127.0.0.1:54017 Accepted
+[Tue May 26 21:03:48 2026] 127.0.0.1:54017 [200]: GET /dashboard.php
+[Tue May 26 21:03:48 2026] 127.0.0.1:54017 Closing
+[Tue May 26 21:03:48 2026] 127.0.0.1:54018 Accepted
+[Tue May 26 21:03:48 2026] 127.0.0.1:54019 Accepted
+[Tue May 26 21:03:48 2026] 127.0.0.1:54018 [200]: GET /assets/css/styles.css?v=20260526-hero-fix
+[Tue May 26 21:03:48 2026] 127.0.0.1:54019 [200]: GET /assets/js/app.js?v=20260526-hero-fix
+[Tue May 26 21:03:48 2026] 127.0.0.1:54018 Closing
+[Tue May 26 21:03:48 2026] 127.0.0.1:54019 Closing
+[Tue May 26 21:49:01 2026] 127.0.0.1:65362 Accepted
+[Tue May 26 21:49:01 2026] 127.0.0.1:65362 [200]: GET /login.php
+[Tue May 26 21:49:01 2026] 127.0.0.1:65362 Closing
+[Tue May 26 21:49:01 2026] 127.0.0.1:65363 Accepted
+[Tue May 26 21:49:01 2026] 127.0.0.1:65364 Accepted
+[Tue May 26 21:49:01 2026] 127.0.0.1:65364 [200]: GET /assets/css/styles.css
+[Tue May 26 21:49:01 2026] 127.0.0.1:65363 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:01 2026] 127.0.0.1:65364 Closing
+[Tue May 26 21:49:01 2026] 127.0.0.1:65363 Closing
+[Tue May 26 21:49:05 2026] 127.0.0.1:65380 Accepted
+[Tue May 26 21:49:05 2026] 127.0.0.1:65380 [302]: GET /favicon.ico
+[Tue May 26 21:49:05 2026] 127.0.0.1:65380 Closing
+[Tue May 26 21:49:05 2026] 127.0.0.1:65381 Accepted
+[Tue May 26 21:49:05 2026] 127.0.0.1:65381 [200]: GET /login.php
+[Tue May 26 21:49:05 2026] 127.0.0.1:65381 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65382 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65382 [302]: POST /login.php
+[Tue May 26 21:49:06 2026] 127.0.0.1:65382 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65383 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65383 [200]: GET /dashboard.php
+[Tue May 26 21:49:06 2026] 127.0.0.1:65383 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65384 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65384 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:06 2026] 127.0.0.1:65384 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65385 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65386 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65385 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:06 2026] 127.0.0.1:65386 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:06 2026] 127.0.0.1:65387 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65387 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:06 2026] 127.0.0.1:65385 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65386 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65387 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65388 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65388 [302]: GET /favicon.ico
+[Tue May 26 21:49:06 2026] 127.0.0.1:65388 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65389 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65389 [200]: GET /dashboard.php
+[Tue May 26 21:49:06 2026] 127.0.0.1:65389 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65390 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65390 [200]: GET /assignments.php
+[Tue May 26 21:49:06 2026] 127.0.0.1:65390 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65391 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65391 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:06 2026] 127.0.0.1:65391 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65395 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65396 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65395 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:06 2026] 127.0.0.1:65396 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:06 2026] 127.0.0.1:65397 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65397 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:06 2026] 127.0.0.1:65395 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65396 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65397 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65398 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65398 [302]: GET /favicon.ico
+[Tue May 26 21:49:06 2026] 127.0.0.1:65398 Closing
+[Tue May 26 21:49:06 2026] 127.0.0.1:65399 Accepted
+[Tue May 26 21:49:06 2026] 127.0.0.1:65399 [200]: GET /dashboard.php
+[Tue May 26 21:49:06 2026] 127.0.0.1:65399 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65402 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65402 [200]: GET /study-materials.php
+[Tue May 26 21:49:07 2026] 127.0.0.1:65402 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65403 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65403 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:07 2026] 127.0.0.1:65404 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65403 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65405 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65404 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:07 2026] 127.0.0.1:65405 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:07 2026] 127.0.0.1:65404 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65405 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65406 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65406 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:07 2026] 127.0.0.1:65406 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65407 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65407 [302]: GET /favicon.ico
+[Tue May 26 21:49:07 2026] 127.0.0.1:65407 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65408 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65408 [200]: GET /dashboard.php
+[Tue May 26 21:49:07 2026] 127.0.0.1:65408 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65409 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65409 [200]: GET /modules.php
+[Tue May 26 21:49:07 2026] 127.0.0.1:65409 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65410 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65410 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:07 2026] 127.0.0.1:65411 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65412 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65411 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:07 2026] 127.0.0.1:65412 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:07 2026] 127.0.0.1:65410 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65411 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65412 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65413 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65413 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:07 2026] 127.0.0.1:65413 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65414 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65414 [302]: GET /favicon.ico
+[Tue May 26 21:49:07 2026] 127.0.0.1:65414 Closing
+[Tue May 26 21:49:07 2026] 127.0.0.1:65415 Accepted
+[Tue May 26 21:49:07 2026] 127.0.0.1:65415 [200]: GET /dashboard.php
+[Tue May 26 21:49:07 2026] 127.0.0.1:65415 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65416 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65416 [200]: GET /past-papers.php
+[Tue May 26 21:49:08 2026] 127.0.0.1:65416 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65417 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65417 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:08 2026] 127.0.0.1:65418 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65417 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65419 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65418 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:08 2026] 127.0.0.1:65419 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:08 2026] 127.0.0.1:65418 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65419 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65420 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65420 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:08 2026] 127.0.0.1:65420 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65421 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65421 [302]: GET /favicon.ico
+[Tue May 26 21:49:08 2026] 127.0.0.1:65421 Closing
+[Tue May 26 21:49:08 2026] 127.0.0.1:65422 Accepted
+[Tue May 26 21:49:08 2026] 127.0.0.1:65422 [200]: GET /dashboard.php
+[Tue May 26 21:49:08 2026] 127.0.0.1:65422 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65423 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65423 [200]: GET /dashboard.php
+[Tue May 26 21:49:09 2026] 127.0.0.1:65423 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65424 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65424 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:49:09 2026] 127.0.0.1:65424 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65425 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65425 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:49:09 2026] 127.0.0.1:65425 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65426 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65427 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65426 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:49:09 2026] 127.0.0.1:65427 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:49:09 2026] 127.0.0.1:65426 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65427 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65428 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65428 [302]: GET /favicon.ico
+[Tue May 26 21:49:09 2026] 127.0.0.1:65428 Closing
+[Tue May 26 21:49:09 2026] 127.0.0.1:65429 Accepted
+[Tue May 26 21:49:09 2026] 127.0.0.1:65429 [200]: GET /dashboard.php
+[Tue May 26 21:49:09 2026] 127.0.0.1:65429 Closing
+[Tue May 26 21:56:25 2026] 127.0.0.1:65489 Accepted
+[Tue May 26 21:56:25 2026] 127.0.0.1:65489 [200]: GET /login.php
+[Tue May 26 21:56:25 2026] 127.0.0.1:65489 Closing
+[Tue May 26 21:56:25 2026] 127.0.0.1:65490 Accepted
+[Tue May 26 21:56:25 2026] 127.0.0.1:65490 [302]: POST /login.php
+[Tue May 26 21:56:25 2026] 127.0.0.1:65490 Closing
+[Tue May 26 21:56:25 2026] 127.0.0.1:65491 Accepted
+[Tue May 26 21:56:25 2026] 127.0.0.1:65491 [200]: GET /dashboard.php
+[Tue May 26 21:56:25 2026] 127.0.0.1:65491 Closing
+[Tue May 26 21:57:32 2026] 127.0.0.1:65497 Accepted
+[Tue May 26 21:57:32 2026] 127.0.0.1:65497 [200]: GET /login.php
+[Tue May 26 21:57:32 2026] 127.0.0.1:65497 Closing
+[Tue May 26 21:57:32 2026] 127.0.0.1:65498 Accepted
+[Tue May 26 21:57:32 2026] 127.0.0.1:65499 Accepted
+[Tue May 26 21:57:32 2026] 127.0.0.1:65499 [200]: GET /assets/css/styles.css
+[Tue May 26 21:57:32 2026] 127.0.0.1:65498 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:57:32 2026] 127.0.0.1:65499 Closing
+[Tue May 26 21:57:32 2026] 127.0.0.1:65498 Closing
+[Tue May 26 21:57:35 2026] 127.0.0.1:65513 Accepted
+[Tue May 26 21:57:35 2026] 127.0.0.1:65513 [302]: GET /favicon.ico
+[Tue May 26 21:57:35 2026] 127.0.0.1:65513 Closing
+[Tue May 26 21:57:35 2026] 127.0.0.1:65514 Accepted
+[Tue May 26 21:57:35 2026] 127.0.0.1:65514 [200]: GET /login.php
+[Tue May 26 21:57:35 2026] 127.0.0.1:65514 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65515 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65515 [302]: POST /login.php
+[Tue May 26 21:57:36 2026] 127.0.0.1:65515 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65517 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65517 [200]: GET /dashboard.php
+[Tue May 26 21:57:36 2026] 127.0.0.1:65517 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65518 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65518 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:57:36 2026] 127.0.0.1:65518 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65519 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65519 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:57:36 2026] 127.0.0.1:65519 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65520 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65520 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:57:36 2026] 127.0.0.1:65521 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65521 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:57:36 2026] 127.0.0.1:65520 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65521 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65522 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65522 [302]: GET /favicon.ico
+[Tue May 26 21:57:36 2026] 127.0.0.1:65522 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65523 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65523 [200]: GET /dashboard.php
+[Tue May 26 21:57:36 2026] 127.0.0.1:65523 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65524 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65524 [200]: GET /assignments.php
+[Tue May 26 21:57:36 2026] 127.0.0.1:65524 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65525 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65525 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:57:36 2026] 127.0.0.1:65525 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65526 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65527 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65526 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:57:36 2026] 127.0.0.1:65527 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:57:36 2026] 127.0.0.1:65526 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65528 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65527 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65528 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:57:36 2026] 127.0.0.1:65528 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65529 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65529 [302]: GET /favicon.ico
+[Tue May 26 21:57:36 2026] 127.0.0.1:65529 Closing
+[Tue May 26 21:57:36 2026] 127.0.0.1:65530 Accepted
+[Tue May 26 21:57:36 2026] 127.0.0.1:65530 [200]: GET /dashboard.php
+[Tue May 26 21:57:36 2026] 127.0.0.1:65530 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:65531 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:65531 [200]: GET /modules.php
+[Tue May 26 21:57:37 2026] 127.0.0.1:65531 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:65532 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:65533 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:65534 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:65532 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 21:57:37 2026] 127.0.0.1:65533 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 21:57:37 2026] 127.0.0.1:65534 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 21:57:37 2026] 127.0.0.1:65532 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:49152 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:65533 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:65534 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:49152 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 21:57:37 2026] 127.0.0.1:49152 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:49153 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:49153 [302]: GET /favicon.ico
+[Tue May 26 21:57:37 2026] 127.0.0.1:49153 Closing
+[Tue May 26 21:57:37 2026] 127.0.0.1:49154 Accepted
+[Tue May 26 21:57:37 2026] 127.0.0.1:49154 [200]: GET /dashboard.php
+[Tue May 26 21:57:37 2026] 127.0.0.1:49154 Closing
+[Tue May 26 22:04:58 2026] 127.0.0.1:49269 Accepted
+[Tue May 26 22:04:58 2026] 127.0.0.1:49269 [200]: GET /login.php
+[Tue May 26 22:04:58 2026] 127.0.0.1:49269 Closing
+[Tue May 26 22:04:58 2026] 127.0.0.1:49270 Accepted
+[Tue May 26 22:04:59 2026] 127.0.0.1:49270 [302]: POST /login.php
+[Tue May 26 22:04:59 2026] 127.0.0.1:49270 Closing
+[Tue May 26 22:04:59 2026] 127.0.0.1:49271 Accepted
+[Tue May 26 22:04:59 2026] 127.0.0.1:49271 [200]: GET /dashboard.php
+[Tue May 26 22:04:59 2026] 127.0.0.1:49271 Closing
+[Tue May 26 22:05:57 2026] 127.0.0.1:49276 Accepted
+[Tue May 26 22:05:57 2026] 127.0.0.1:49276 [200]: GET /login.php
+[Tue May 26 22:05:57 2026] 127.0.0.1:49276 Closing
+[Tue May 26 22:05:57 2026] 127.0.0.1:49277 Accepted
+[Tue May 26 22:05:57 2026] 127.0.0.1:49277 [200]: GET /assets/css/styles.css
+[Tue May 26 22:05:57 2026] 127.0.0.1:49278 Accepted
+[Tue May 26 22:05:57 2026] 127.0.0.1:49278 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:05:57 2026] 127.0.0.1:49277 Closing
+[Tue May 26 22:05:57 2026] 127.0.0.1:49278 Closing
+[Tue May 26 22:05:59 2026] 127.0.0.1:49290 Accepted
+[Tue May 26 22:05:59 2026] 127.0.0.1:49290 [302]: GET /favicon.ico
+[Tue May 26 22:05:59 2026] 127.0.0.1:49290 Closing
+[Tue May 26 22:05:59 2026] 127.0.0.1:49291 Accepted
+[Tue May 26 22:05:59 2026] 127.0.0.1:49291 [200]: GET /login.php
+[Tue May 26 22:05:59 2026] 127.0.0.1:49291 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49292 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49292 [302]: POST /login.php
+[Tue May 26 22:06:00 2026] 127.0.0.1:49292 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49293 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49293 [200]: GET /dashboard.php
+[Tue May 26 22:06:00 2026] 127.0.0.1:49293 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49294 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49295 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49296 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49294 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:00 2026] 127.0.0.1:49295 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:00 2026] 127.0.0.1:49296 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:00 2026] 127.0.0.1:49294 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49295 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49296 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49297 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49297 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:00 2026] 127.0.0.1:49297 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49298 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49298 [302]: GET /favicon.ico
+[Tue May 26 22:06:00 2026] 127.0.0.1:49298 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49299 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49300 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49299 [200]: GET /assignments.php
+[Tue May 26 22:06:00 2026] 127.0.0.1:49299 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49300 [200]: GET /dashboard.php
+[Tue May 26 22:06:00 2026] 127.0.0.1:49300 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49301 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49302 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49301 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:00 2026] 127.0.0.1:49303 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49302 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:00 2026] 127.0.0.1:49304 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49303 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:00 2026] 127.0.0.1:49304 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:00 2026] 127.0.0.1:49301 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49302 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49303 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49304 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49305 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49305 [302]: GET /favicon.ico
+[Tue May 26 22:06:00 2026] 127.0.0.1:49305 Closing
+[Tue May 26 22:06:00 2026] 127.0.0.1:49306 Accepted
+[Tue May 26 22:06:00 2026] 127.0.0.1:49306 [200]: GET /dashboard.php
+[Tue May 26 22:06:00 2026] 127.0.0.1:49306 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49308 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49308 [200]: GET /modules.php
+[Tue May 26 22:06:01 2026] 127.0.0.1:49308 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49309 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49309 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:01 2026] 127.0.0.1:49309 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49310 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49310 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:01 2026] 127.0.0.1:49311 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49310 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49311 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:01 2026] 127.0.0.1:49311 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49312 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49312 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:01 2026] 127.0.0.1:49312 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49313 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49313 [302]: GET /favicon.ico
+[Tue May 26 22:06:01 2026] 127.0.0.1:49313 Closing
+[Tue May 26 22:06:01 2026] 127.0.0.1:49314 Accepted
+[Tue May 26 22:06:01 2026] 127.0.0.1:49314 [200]: GET /dashboard.php
+[Tue May 26 22:06:01 2026] 127.0.0.1:49314 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49315 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49315 [200]: GET /study-materials.php
+[Tue May 26 22:06:02 2026] 127.0.0.1:49315 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49316 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49316 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:02 2026] 127.0.0.1:49316 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49317 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49317 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:02 2026] 127.0.0.1:49317 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49318 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49318 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:02 2026] 127.0.0.1:49318 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49319 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49319 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:02 2026] 127.0.0.1:49319 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49320 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49320 [302]: GET /favicon.ico
+[Tue May 26 22:06:02 2026] 127.0.0.1:49320 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49321 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49321 [200]: GET /dashboard.php
+[Tue May 26 22:06:02 2026] 127.0.0.1:49321 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49326 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49326 [200]: GET /past-papers.php
+[Tue May 26 22:06:02 2026] 127.0.0.1:49326 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49327 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49328 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49327 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:02 2026] 127.0.0.1:49328 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:02 2026] 127.0.0.1:49329 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49329 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:02 2026] 127.0.0.1:49327 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49328 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49329 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49330 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49330 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:02 2026] 127.0.0.1:49330 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49331 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49331 [302]: GET /favicon.ico
+[Tue May 26 22:06:02 2026] 127.0.0.1:49331 Closing
+[Tue May 26 22:06:02 2026] 127.0.0.1:49332 Accepted
+[Tue May 26 22:06:02 2026] 127.0.0.1:49332 [200]: GET /dashboard.php
+[Tue May 26 22:06:02 2026] 127.0.0.1:49332 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49335 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49335 [200]: GET /dashboard.php
+[Tue May 26 22:06:03 2026] 127.0.0.1:49335 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49336 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49336 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:06:03 2026] 127.0.0.1:49337 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49338 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49337 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:06:03 2026] 127.0.0.1:49336 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49338 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:06:03 2026] 127.0.0.1:49337 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49338 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49339 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49339 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:06:03 2026] 127.0.0.1:49339 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49340 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49340 [302]: GET /favicon.ico
+[Tue May 26 22:06:03 2026] 127.0.0.1:49340 Closing
+[Tue May 26 22:06:03 2026] 127.0.0.1:49341 Accepted
+[Tue May 26 22:06:03 2026] 127.0.0.1:49341 [200]: GET /dashboard.php
+[Tue May 26 22:06:03 2026] 127.0.0.1:49341 Closing
+[Tue May 26 22:08:55 2026] 127.0.0.1:49363 Accepted
+[Tue May 26 22:08:55 2026] 127.0.0.1:49363 [200]: GET /login.php
+[Tue May 26 22:08:55 2026] 127.0.0.1:49363 Closing
+[Tue May 26 22:08:55 2026] 127.0.0.1:49364 Accepted
+[Tue May 26 22:08:55 2026] 127.0.0.1:49364 [200]: GET /assets/css/styles.css
+[Tue May 26 22:08:55 2026] 127.0.0.1:49365 Accepted
+[Tue May 26 22:08:55 2026] 127.0.0.1:49365 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:08:55 2026] 127.0.0.1:49364 Closing
+[Tue May 26 22:08:55 2026] 127.0.0.1:49365 Closing
+[Tue May 26 22:09:03 2026] 127.0.0.1:49392 Accepted
+[Tue May 26 22:09:03 2026] 127.0.0.1:49392 [302]: GET /favicon.ico
+[Tue May 26 22:09:03 2026] 127.0.0.1:49392 Closing
+[Tue May 26 22:09:03 2026] 127.0.0.1:49393 Accepted
+[Tue May 26 22:09:03 2026] 127.0.0.1:49393 [200]: GET /login.php
+[Tue May 26 22:09:03 2026] 127.0.0.1:49393 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49394 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49394 [302]: POST /login.php
+[Tue May 26 22:09:04 2026] 127.0.0.1:49394 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49395 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49395 [200]: GET /dashboard.php
+[Tue May 26 22:09:04 2026] 127.0.0.1:49395 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49396 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49396 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:09:04 2026] 127.0.0.1:49396 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49397 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49398 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49397 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:09:04 2026] 127.0.0.1:49398 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:09:04 2026] 127.0.0.1:49399 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49397 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49399 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:09:04 2026] 127.0.0.1:49398 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49399 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49400 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49400 [302]: GET /favicon.ico
+[Tue May 26 22:09:04 2026] 127.0.0.1:49400 Closing
+[Tue May 26 22:09:04 2026] 127.0.0.1:49401 Accepted
+[Tue May 26 22:09:04 2026] 127.0.0.1:49401 [200]: GET /dashboard.php
+[Tue May 26 22:09:04 2026] 127.0.0.1:49401 Closing
+[Tue May 26 22:28:50 2026] 127.0.0.1:49560 Accepted
+[Tue May 26 22:28:50 2026] 127.0.0.1:49560 [302]: GET /dashboard.php
+[Tue May 26 22:28:50 2026] 127.0.0.1:49560 Closing
+[Tue May 26 22:29:50 2026] 127.0.0.1:49570 Accepted
+[Tue May 26 22:29:50 2026] 127.0.0.1:49570 [302]: GET /
+[Tue May 26 22:29:50 2026] 127.0.0.1:49570 Closing
+[Tue May 26 22:29:50 2026] 127.0.0.1:49571 Accepted
+[Tue May 26 22:29:50 2026] 127.0.0.1:49571 [200]: GET /login.php
+[Tue May 26 22:29:50 2026] 127.0.0.1:49571 Closing
+[Tue May 26 22:29:50 2026] 127.0.0.1:49572 Accepted
+[Tue May 26 22:29:50 2026] 127.0.0.1:49573 Accepted
+[Tue May 26 22:29:50 2026] 127.0.0.1:49572 [200]: GET /assets/css/styles.css
+[Tue May 26 22:29:50 2026] 127.0.0.1:49573 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:29:50 2026] 127.0.0.1:49572 Closing
+[Tue May 26 22:29:50 2026] 127.0.0.1:49573 Closing
+[Tue May 26 22:29:56 2026] 127.0.0.1:49574 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49574 [302]: POST /login.php
+[Tue May 26 22:29:57 2026] 127.0.0.1:49574 Closing
+[Tue May 26 22:29:57 2026] 127.0.0.1:49575 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49575 [200]: GET /dashboard.php
+[Tue May 26 22:29:57 2026] 127.0.0.1:49575 Closing
+[Tue May 26 22:29:57 2026] 127.0.0.1:49576 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49576 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:29:57 2026] 127.0.0.1:49577 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49577 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:29:57 2026] 127.0.0.1:49576 Closing
+[Tue May 26 22:29:57 2026] 127.0.0.1:49578 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49578 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:29:57 2026] 127.0.0.1:49577 Closing
+[Tue May 26 22:29:57 2026] 127.0.0.1:49578 Closing
+[Tue May 26 22:29:57 2026] 127.0.0.1:49579 Accepted
+[Tue May 26 22:29:57 2026] 127.0.0.1:49579 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:29:57 2026] 127.0.0.1:49579 Closing
+[Tue May 26 22:30:12 2026] 127.0.0.1:49580 Accepted
+[Tue May 26 22:30:12 2026] 127.0.0.1:49580 [200]: GET /timetable.php
+[Tue May 26 22:30:12 2026] 127.0.0.1:49580 Closing
+[Tue May 26 22:30:12 2026] 127.0.0.1:49581 Accepted
+[Tue May 26 22:30:12 2026] 127.0.0.1:49582 Accepted
+[Tue May 26 22:30:12 2026] 127.0.0.1:49583 Accepted
+[Tue May 26 22:30:12 2026] 127.0.0.1:49581 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:30:12 2026] 127.0.0.1:49582 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:30:12 2026] 127.0.0.1:49583 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:30:12 2026] 127.0.0.1:49581 Closing
+[Tue May 26 22:30:12 2026] 127.0.0.1:49582 Closing
+[Tue May 26 22:30:12 2026] 127.0.0.1:49583 Closing
+[Tue May 26 22:30:12 2026] 127.0.0.1:49584 Accepted
+[Tue May 26 22:30:12 2026] 127.0.0.1:49584 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:30:12 2026] 127.0.0.1:49584 Closing
+[Tue May 26 22:49:08 2026] 127.0.0.1:49722 Accepted
+[Tue May 26 22:49:08 2026] 127.0.0.1:49722 [200]: GET /modules.php
+[Tue May 26 22:49:08 2026] 127.0.0.1:49722 Closing
+[Tue May 26 22:49:08 2026] 127.0.0.1:49723 Accepted
+[Tue May 26 22:49:08 2026] 127.0.0.1:49724 Accepted
+[Tue May 26 22:49:08 2026] 127.0.0.1:49725 Accepted
+[Tue May 26 22:49:08 2026] 127.0.0.1:49723 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:49:08 2026] 127.0.0.1:49724 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:49:08 2026] 127.0.0.1:49725 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:49:08 2026] 127.0.0.1:49723 Closing
+[Tue May 26 22:49:08 2026] 127.0.0.1:49724 Closing
+[Tue May 26 22:49:08 2026] 127.0.0.1:49725 Closing
+[Tue May 26 22:49:09 2026] 127.0.0.1:49727 Accepted
+[Tue May 26 22:49:09 2026] 127.0.0.1:49727 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:49:09 2026] 127.0.0.1:49727 Closing
+[Tue May 26 22:49:18 2026] 127.0.0.1:49729 Accepted
+[Tue May 26 22:49:18 2026] 127.0.0.1:49729 [200]: GET /dashboard.php
+[Tue May 26 22:49:18 2026] 127.0.0.1:49729 Closing
+[Tue May 26 22:49:18 2026] 127.0.0.1:49730 Accepted
+[Tue May 26 22:49:18 2026] 127.0.0.1:49730 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:49:18 2026] 127.0.0.1:49731 Accepted
+[Tue May 26 22:49:18 2026] 127.0.0.1:49731 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:49:18 2026] 127.0.0.1:49730 Closing
+[Tue May 26 22:49:18 2026] 127.0.0.1:49731 Closing
+[Tue May 26 22:49:18 2026] 127.0.0.1:49732 Accepted
+[Tue May 26 22:49:18 2026] 127.0.0.1:49732 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:49:18 2026] 127.0.0.1:49732 Closing
+[Tue May 26 22:49:19 2026] 127.0.0.1:49733 Accepted
+[Tue May 26 22:49:19 2026] 127.0.0.1:49733 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:49:19 2026] 127.0.0.1:49733 Closing
+[Tue May 26 22:49:20 2026] 127.0.0.1:49735 Accepted
+[Tue May 26 22:49:20 2026] 127.0.0.1:49735 [200]: GET /modules.php
+[Tue May 26 22:49:20 2026] 127.0.0.1:49735 Closing
+[Tue May 26 22:49:20 2026] 127.0.0.1:49736 Accepted
+[Tue May 26 22:49:20 2026] 127.0.0.1:49736 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:49:20 2026] 127.0.0.1:49737 Accepted
+[Tue May 26 22:49:20 2026] 127.0.0.1:49737 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:49:20 2026] 127.0.0.1:49736 Closing
+[Tue May 26 22:49:20 2026] 127.0.0.1:49738 Accepted
+[Tue May 26 22:49:20 2026] 127.0.0.1:49738 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:49:20 2026] 127.0.0.1:49737 Closing
+[Tue May 26 22:49:20 2026] 127.0.0.1:49738 Closing
+[Tue May 26 22:49:21 2026] 127.0.0.1:49739 Accepted
+[Tue May 26 22:49:21 2026] 127.0.0.1:49739 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:49:21 2026] 127.0.0.1:49739 Closing
+[Tue May 26 22:49:33 2026] 127.0.0.1:49740 Accepted
+[Tue May 26 22:49:33 2026] 127.0.0.1:49740 [200]: GET /dashboard.php
+[Tue May 26 22:49:33 2026] 127.0.0.1:49740 Closing
+[Tue May 26 22:49:33 2026] 127.0.0.1:49741 Accepted
+[Tue May 26 22:49:33 2026] 127.0.0.1:49741 [200]: GET /assets/css/styles.css?v=20260526-original-ui
+[Tue May 26 22:49:33 2026] 127.0.0.1:49741 Closing
+[Tue May 26 22:49:33 2026] 127.0.0.1:49742 Accepted
+[Tue May 26 22:49:33 2026] 127.0.0.1:49742 [200]: GET /assets/img/stuca-logo.png
+[Tue May 26 22:49:33 2026] 127.0.0.1:49743 Accepted
+[Tue May 26 22:49:33 2026] 127.0.0.1:49743 [200]: GET /assets/img/john-avatar.png
+[Tue May 26 22:49:33 2026] 127.0.0.1:49742 Closing
+[Tue May 26 22:49:33 2026] 127.0.0.1:49743 Closing
+[Tue May 26 22:49:33 2026] 127.0.0.1:49744 Accepted
+[Tue May 26 22:49:33 2026] 127.0.0.1:49744 [200]: GET /assets/js/app.js?v=20260526-original-ui
+[Tue May 26 22:49:33 2026] 127.0.0.1:49744 Closing
+[Wed May 27 00:23:51 2026] 127.0.0.1:50173 Accepted
+[Wed May 27 00:23:52 2026] 127.0.0.1:50173 [200]: GET /login.php
+[Wed May 27 00:23:52 2026] 127.0.0.1:50173 Closing
+[Wed May 27 00:23:52 2026] 127.0.0.1:50174 Accepted
+[Wed May 27 00:23:52 2026] 127.0.0.1:50174 [302]: POST /login.php
+[Wed May 27 00:23:52 2026] 127.0.0.1:50174 Closing
+[Wed May 27 00:23:52 2026] 127.0.0.1:50175 Accepted
+[Wed May 27 00:23:52 2026] 127.0.0.1:50175 [200]: GET /dashboard.php
+[Wed May 27 00:23:52 2026] 127.0.0.1:50175 Closing
+[Wed May 27 00:24:46 2026] 127.0.0.1:50186 Accepted
+[Wed May 27 00:24:46 2026] 127.0.0.1:50186 [200]: GET /login.php
+[Wed May 27 00:24:46 2026] 127.0.0.1:50186 Closing
+[Wed May 27 00:24:46 2026] 127.0.0.1:50187 Accepted
+[Wed May 27 00:24:46 2026] 127.0.0.1:50187 [200]: GET /assets/css/styles.css
+[Wed May 27 00:24:46 2026] 127.0.0.1:50188 Accepted
+[Wed May 27 00:24:46 2026] 127.0.0.1:50188 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:24:46 2026] 127.0.0.1:50187 Closing
+[Wed May 27 00:24:46 2026] 127.0.0.1:50188 Closing
+[Wed May 27 00:24:47 2026] 127.0.0.1:50196 Accepted
+[Wed May 27 00:24:47 2026] 127.0.0.1:50196 [302]: GET /favicon.ico
+[Wed May 27 00:24:47 2026] 127.0.0.1:50196 Closing
+[Wed May 27 00:24:47 2026] 127.0.0.1:50197 Accepted
+[Wed May 27 00:24:47 2026] 127.0.0.1:50197 [200]: GET /login.php
+[Wed May 27 00:24:47 2026] 127.0.0.1:50197 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50198 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50198 [302]: POST /login.php
+[Wed May 27 00:24:48 2026] 127.0.0.1:50198 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50199 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50199 [200]: GET /dashboard.php
+[Wed May 27 00:24:48 2026] 127.0.0.1:50199 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50200 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50200 [200]: GET /assets/css/styles.css?v=20260527-smaller-type
+[Wed May 27 00:24:48 2026] 127.0.0.1:50200 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50201 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50201 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:24:48 2026] 127.0.0.1:50201 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50202 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50202 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:24:48 2026] 127.0.0.1:50203 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50203 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:24:48 2026] 127.0.0.1:50202 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50203 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50204 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50204 [302]: GET /favicon.ico
+[Wed May 27 00:24:48 2026] 127.0.0.1:50204 Closing
+[Wed May 27 00:24:48 2026] 127.0.0.1:50205 Accepted
+[Wed May 27 00:24:48 2026] 127.0.0.1:50205 [200]: GET /dashboard.php
+[Wed May 27 00:24:48 2026] 127.0.0.1:50205 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50206 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50206 [200]: GET /assignments.php
+[Wed May 27 00:24:49 2026] 127.0.0.1:50206 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50207 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50207 [200]: GET /assets/css/styles.css?v=20260527-smaller-type
+[Wed May 27 00:24:49 2026] 127.0.0.1:50208 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50207 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50208 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:24:49 2026] 127.0.0.1:50208 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50209 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50209 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:24:49 2026] 127.0.0.1:50209 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50210 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50210 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:24:49 2026] 127.0.0.1:50210 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50211 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50211 [302]: GET /favicon.ico
+[Wed May 27 00:24:49 2026] 127.0.0.1:50211 Closing
+[Wed May 27 00:24:49 2026] 127.0.0.1:50212 Accepted
+[Wed May 27 00:24:49 2026] 127.0.0.1:50212 [200]: GET /dashboard.php
+[Wed May 27 00:24:49 2026] 127.0.0.1:50212 Closing
+[Wed May 27 00:32:05 2026] 127.0.0.1:50280 Accepted
+[Wed May 27 00:32:05 2026] 127.0.0.1:50280 [200]: GET /dashboard.php
+[Wed May 27 00:32:05 2026] 127.0.0.1:50280 Closing
+[Wed May 27 00:32:05 2026] 127.0.0.1:50281 Accepted
+[Wed May 27 00:32:05 2026] 127.0.0.1:50281 [200]: GET /assets/css/styles.css?v=20260527-compact-type
+[Wed May 27 00:32:05 2026] 127.0.0.1:50282 Accepted
+[Wed May 27 00:32:05 2026] 127.0.0.1:50283 Accepted
+[Wed May 27 00:32:05 2026] 127.0.0.1:50282 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:32:05 2026] 127.0.0.1:50283 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:32:05 2026] 127.0.0.1:50281 Closing
+[Wed May 27 00:32:05 2026] 127.0.0.1:50282 Closing
+[Wed May 27 00:32:05 2026] 127.0.0.1:50283 Closing
+[Wed May 27 00:32:05 2026] 127.0.0.1:50284 Accepted
+[Wed May 27 00:32:05 2026] 127.0.0.1:50284 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:32:05 2026] 127.0.0.1:50284 Closing
+[Wed May 27 00:33:35 2026] 127.0.0.1:50300 Accepted
+[Wed May 27 00:33:35 2026] 127.0.0.1:50300 [200]: GET /login.php
+[Wed May 27 00:33:35 2026] 127.0.0.1:50300 Closing
+[Wed May 27 00:33:35 2026] 127.0.0.1:50301 Accepted
+[Wed May 27 00:33:35 2026] 127.0.0.1:50302 Accepted
+[Wed May 27 00:33:35 2026] 127.0.0.1:50302 [200]: GET /assets/css/styles.css
+[Wed May 27 00:33:35 2026] 127.0.0.1:50301 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:33:35 2026] 127.0.0.1:50302 Closing
+[Wed May 27 00:33:35 2026] 127.0.0.1:50301 Closing
+[Wed May 27 00:33:36 2026] 127.0.0.1:50318 Accepted
+[Wed May 27 00:33:36 2026] 127.0.0.1:50318 [302]: GET /favicon.ico
+[Wed May 27 00:33:36 2026] 127.0.0.1:50318 Closing
+[Wed May 27 00:33:36 2026] 127.0.0.1:50319 Accepted
+[Wed May 27 00:33:36 2026] 127.0.0.1:50319 [200]: GET /login.php
+[Wed May 27 00:33:36 2026] 127.0.0.1:50319 Closing
+[Wed May 27 00:33:36 2026] 127.0.0.1:50320 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50320 [302]: POST /login.php
+[Wed May 27 00:33:37 2026] 127.0.0.1:50320 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50321 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50321 [200]: GET /dashboard.php
+[Wed May 27 00:33:37 2026] 127.0.0.1:50321 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50322 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50322 [200]: GET /assets/css/styles.css?v=20260527-compact-type
+[Wed May 27 00:33:37 2026] 127.0.0.1:50323 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50323 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:33:37 2026] 127.0.0.1:50322 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50323 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50324 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50324 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:33:37 2026] 127.0.0.1:50324 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50325 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50325 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:33:37 2026] 127.0.0.1:50325 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50326 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50326 [302]: GET /favicon.ico
+[Wed May 27 00:33:37 2026] 127.0.0.1:50326 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50327 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50327 [200]: GET /dashboard.php
+[Wed May 27 00:33:37 2026] 127.0.0.1:50327 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50328 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50328 [200]: GET /assignments.php
+[Wed May 27 00:33:37 2026] 127.0.0.1:50328 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50329 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50329 [200]: GET /assets/css/styles.css?v=20260527-compact-type
+[Wed May 27 00:33:37 2026] 127.0.0.1:50329 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50330 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50330 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:33:37 2026] 127.0.0.1:50330 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50331 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50331 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:33:37 2026] 127.0.0.1:50331 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50332 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50332 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:33:37 2026] 127.0.0.1:50332 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50333 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50333 [302]: GET /favicon.ico
+[Wed May 27 00:33:37 2026] 127.0.0.1:50333 Closing
+[Wed May 27 00:33:37 2026] 127.0.0.1:50334 Accepted
+[Wed May 27 00:33:37 2026] 127.0.0.1:50334 [200]: GET /dashboard.php
+[Wed May 27 00:33:37 2026] 127.0.0.1:50334 Closing
+[Wed May 27 00:35:43 2026] 127.0.0.1:50382 Accepted
+[Wed May 27 00:35:43 2026] 127.0.0.1:50382 [200]: GET /login.php
+[Wed May 27 00:35:43 2026] 127.0.0.1:50382 Closing
+[Wed May 27 00:35:43 2026] 127.0.0.1:50383 Accepted
+[Wed May 27 00:35:43 2026] 127.0.0.1:50383 [200]: GET /assets/css/styles.css
+[Wed May 27 00:35:43 2026] 127.0.0.1:50384 Accepted
+[Wed May 27 00:35:43 2026] 127.0.0.1:50384 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:35:43 2026] 127.0.0.1:50383 Closing
+[Wed May 27 00:35:43 2026] 127.0.0.1:50384 Closing
+[Wed May 27 00:35:44 2026] 127.0.0.1:50395 Accepted
+[Wed May 27 00:35:44 2026] 127.0.0.1:50395 [302]: GET /favicon.ico
+[Wed May 27 00:35:44 2026] 127.0.0.1:50395 Closing
+[Wed May 27 00:35:44 2026] 127.0.0.1:50396 Accepted
+[Wed May 27 00:35:44 2026] 127.0.0.1:50396 [200]: GET /login.php
+[Wed May 27 00:35:44 2026] 127.0.0.1:50396 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50397 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50397 [302]: POST /login.php
+[Wed May 27 00:35:45 2026] 127.0.0.1:50397 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50398 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50398 [200]: GET /dashboard.php
+[Wed May 27 00:35:45 2026] 127.0.0.1:50398 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50399 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50399 [200]: GET /assets/css/styles.css?v=20260527-compact-type2
+[Wed May 27 00:35:45 2026] 127.0.0.1:50399 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50400 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50401 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50402 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50400 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:35:45 2026] 127.0.0.1:50401 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:35:45 2026] 127.0.0.1:50402 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:35:45 2026] 127.0.0.1:50400 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50401 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50402 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50403 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50403 [302]: GET /favicon.ico
+[Wed May 27 00:35:45 2026] 127.0.0.1:50403 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50404 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50404 [200]: GET /dashboard.php
+[Wed May 27 00:35:45 2026] 127.0.0.1:50404 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50405 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50405 [200]: GET /assignments.php
+[Wed May 27 00:35:45 2026] 127.0.0.1:50405 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50406 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50406 [200]: GET /assets/css/styles.css?v=20260527-compact-type2
+[Wed May 27 00:35:45 2026] 127.0.0.1:50406 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50407 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50408 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50407 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:35:45 2026] 127.0.0.1:50408 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:35:45 2026] 127.0.0.1:50407 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50408 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50409 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50409 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:35:45 2026] 127.0.0.1:50409 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50410 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50410 [302]: GET /favicon.ico
+[Wed May 27 00:35:45 2026] 127.0.0.1:50410 Closing
+[Wed May 27 00:35:45 2026] 127.0.0.1:50411 Accepted
+[Wed May 27 00:35:45 2026] 127.0.0.1:50411 [200]: GET /dashboard.php
+[Wed May 27 00:35:45 2026] 127.0.0.1:50411 Closing
+[Wed May 27 00:35:55 2026] 127.0.0.1:50416 Accepted
+[Wed May 27 00:35:55 2026] 127.0.0.1:50416 [200]: GET /dashboard.php
+[Wed May 27 00:35:55 2026] 127.0.0.1:50416 Closing
+[Wed May 27 00:35:55 2026] 127.0.0.1:50417 Accepted
+[Wed May 27 00:35:55 2026] 127.0.0.1:50417 [200]: GET /assets/css/styles.css?v=20260527-compact-type2
+[Wed May 27 00:35:55 2026] 127.0.0.1:50418 Accepted
+[Wed May 27 00:35:55 2026] 127.0.0.1:50419 Accepted
+[Wed May 27 00:35:55 2026] 127.0.0.1:50417 Closing
+[Wed May 27 00:35:55 2026] 127.0.0.1:50418 [200]: GET /assets/img/stuca-logo.png
+[Wed May 27 00:35:55 2026] 127.0.0.1:50419 [200]: GET /assets/img/john-avatar.png
+[Wed May 27 00:35:55 2026] 127.0.0.1:50418 Closing
+[Wed May 27 00:35:55 2026] 127.0.0.1:50419 Closing
+[Wed May 27 00:35:56 2026] 127.0.0.1:50421 Accepted
+[Wed May 27 00:35:56 2026] 127.0.0.1:50421 [200]: GET /assets/js/app.js?v=20260527-smaller-type
+[Wed May 27 00:35:56 2026] 127.0.0.1:50421 Closing
